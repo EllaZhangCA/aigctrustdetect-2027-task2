@@ -4,13 +4,17 @@
 
 StateReview is the version of ZiWenGuiTian used to classify 7,031 passages in Ancient Greek, Classical Arabic, Classical Chinese and Latin. The detector starts with a character and layout classifier. It revisits a decision when the passage offers sufficient evidence for the opposite label. A final check reads two summaries of intermediate activations from Qwen3 4B and 14B. It can change the initial decision only when both summaries agree on the direction and the mean probability for that direction reaches 0.80. An earlier approved correction takes precedence.
 
+## Organizer files
+
+The [organizer directory](organizer/) contains an encrypted archive with the exact submitted predictions, official training release, redacted development API records and checksums. The password is provided privately to the Task 2 organizers. The code, fitted files, [technical overview](TECHNICAL.md) and [execution logs](logs/) are available directly in this repository.
+
 ## Replay
 
 The [technical overview](TECHNICAL.md) gives the environment, backbone revisions, commands, feature definitions and decision rules. The [40 fitted parameter files](weights/) are included. The replay needs the original two pretrained backbones, Windows and a CUDA GPU. It runs locally, one passage at a time. No API key, stored reply, training data or other test passage is needed to classify a passage.
 
 1. Obtain the [official Task 2 data](https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/shared-tasks/track2). Keep the [training release](https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/shared-tasks/2_train.json) and [test release](https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/shared-tasks/2_test.json) under `data/` without reformatting the JSON.
 2. Check the file digests before loading any serialized model. Use the [inference command](TECHNICAL.md#inference) to write a new `replay.json`.
-3. Compare the output with the [submission record](checks/submission.json). The exact submitted `prediction.json` and official training file are supplied separately to the organizers to keep test identifiers and corpus text out of the public tree. The reference SHA-256 for `prediction.json` is `cb11ee6e2e102e9938693569caf2f9607e7a234116c9c5e2ccf4c71a00519b1d`.
+3. Compare the output with the [submission record](checks/submission.json). The SHA-256 of `prediction.json` from the final submission is `cb11ee6e2e102e9938693569caf2f9607e7a234116c9c5e2ccf4c71a00519b1d`. For a row-by-row check, extract the [organizer archive](organizer/) to `private/` first.
 
 The verifier runs with Python 3.11 or later using only the standard library. Each file argument is optional. Given a reference and a replay, it checks the ID sequence and counts label differences even if the JSON formatting differs.
 

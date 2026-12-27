@@ -27,7 +27,7 @@ Conditions 1 and 2 used the original Arabic text and a version with whitespace c
 
 The separate organizer file `development_calls.json` contains redacted development request records, shared settings, instruction templates, example fingerprints, short response codes and usage counts. Each input fingerprint is SHA-256 over the UTF-8 passage after applying its specified transformation. The example fingerprints refer to unmodified labeled training passages. The verifier reconstructs each request from the official development split and compares its digest after sorting JSON keys and serializing compact UTF-8. It then compares the metadata with the public CSV. It makes no service calls.
 
-From the repository root, use the CPU environment and the two files from the organizer copy.
+Extract the [organizer archive](../organizer/) into `private/`. Run the following command from the repository root in the CPU environment.
 
 ```powershell
 python -I -B api_audit/verify_requests.py private/2_train.json private/development_calls.json
