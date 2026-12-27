@@ -1,0 +1,18 @@
+{
+  "readouts.py": {
+    "sha256": "5b4f2510ef31302ced9c8770b4edac19e90eef26db77694635b8055a75a20a8a",
+    "functions": ["unit", "views", "ridge"]
+  },
+  "compile.py": {
+    "sha256": "c8bbd36af7c98d2493114b42dd6a98d87b0ac51e9bdf9312740071109af7d8f5",
+    "functions": ["design", "go"]
+  },
+  "evaluate.py": {
+    "sha256": "095996a4a3bb1139b769154862cf5df9f144308c826229e6c892538000d69ba6",
+    "role": "Separate nested evaluation protocol, not the deployment fit"
+  },
+  "action.py": {
+    "sha256": "7d67ed8bc5dc4ca2a78374756282f905a0ab79637e6d7a970cf6eb33648b79f5",
+    "role": "Original single-passage feature and inference definition"
+  }
+}

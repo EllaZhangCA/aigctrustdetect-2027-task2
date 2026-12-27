@@ -1,0 +1,5 @@
+view,method,F1,fp,fn,fix,harm
+raw,P6,0.9895464,43,83,0,0
+raw,previous,0.9909558,35,74,23,6
+raw,alone,0.9906239,37,76,21,8
+raw,boundary,0.9907878,37,74,21,6

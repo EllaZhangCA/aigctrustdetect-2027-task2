@@ -1,0 +1,28 @@
+{
+  "scope": "CPU policy refit on archived out-of-fold development inputs",
+  "rows": 21600,
+  "sources": 3597,
+  "cuts": 80,
+  "threshold_max_abs_error": 0.0,
+  "directions": {
+    "0": {
+      "max_abs_error": {
+        "mean": 0.0,
+        "scale": 0.0,
+        "var": 0.0,
+        "coef": 0.0,
+        "intercept": 0.0
+      }
+    },
+    "1": {
+      "max_abs_error": {
+        "mean": 0.0,
+        "scale": 0.0,
+        "var": 0.0,
+        "coef": 0.0,
+        "intercept": 0.0
+      }
+    }
+  },
+  "scope_limit": "No full-corpus retraining or regenerated neural margins in this check."
+}

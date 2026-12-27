@@ -1,0 +1,145 @@
+{
+  "augment.py": {
+    "functions": [
+      "aug_texts",
+      "fit_aug"
+    ],
+    "sha256": "97c69d9d23ab94d795b83b255d7845d829c495faa77b46954efe491be91588f5"
+  },
+  "base.py": {
+    "functions": [
+      "Corpus.__init__"
+    ],
+    "sha256": "c96d1c4c8b9c952bc1c097c6463d77a86df6463aa265c435be11f6681a52ee8c"
+  },
+  "boosted.py": {
+    "functions": [
+      "Boost"
+    ],
+    "sha256": "4635253264e3abb592c95c1ddac24606fd5d9f85c43c0725c4778f1a2d6185e9"
+  },
+  "calibrate29.py": {
+    "functions": [
+      "main"
+    ],
+    "sha256": "64c7a96150333d1b246d029ad12d573286da339ebd2afeb747d3bab41a4f3e0d"
+  },
+  "fit_policy29.py": {
+    "functions": [
+      "run"
+    ],
+    "sha256": "ba14ec85f43d994bd2064166e50a6eb090d8b0769957eb71a486d26c690be6ae"
+  },
+  "fusion.py": {
+    "functions": [
+      "lin_fit",
+      "make_x"
+    ],
+    "sha256": "c3136ee3be3da74b7ee4316be150255b7c48bb33018dfdfe550ea18585649129"
+  },
+  "judge28.py": {
+    "functions": [
+      "features",
+      "fit"
+    ],
+    "sha256": "224269028edef01eae26cd92237f22432f43b5ac0e7b1e6fa327f5fae8e5741d"
+  },
+  "language.py": {
+    "functions": [
+      "counts",
+      "combine"
+    ],
+    "sha256": "133cfab8b3c7a093431606da8648e308e6bd3e30ed65197b9d27561066bab375"
+  },
+  "layout.py": {
+    "functions": [
+      "train_layout",
+      "mutations"
+    ],
+    "sha256": "db0c99f1146556149d23e9dbf5d41a9075c6f8965c49e1f6eca8e0f56258d192"
+  },
+  "line.py": {
+    "functions": [
+      "mutate",
+      "learn"
+    ],
+    "sha256": "153ac733ad61f844329bbf272fe1c677462fbf841913fa43329a71b574e547b6"
+  },
+  "linear.py": {
+    "functions": [
+      "fit_linear"
+    ],
+    "sha256": "ce026e9aa9fb1aee2fddf6362a03b301d54a385670e7deee6201bc50d220d6ab"
+  },
+  "members.py": {
+    "functions": [
+      "blocks",
+      "subspaces",
+      "fit_one"
+    ],
+    "sha256": "e1fc0c25857d591590b6ea4a61fe24ddda525c27f877aab8544fd5b2fe7e34c7"
+  },
+  "model.py": {
+    "functions": [
+      "held_scores"
+    ],
+    "sha256": "4c3822c2cf2b454afcfbb4222f8f5d4eac3c3938933ee5621f65ea5963a05c3a"
+  },
+  "nested28.py": {
+    "functions": [
+      "reflow"
+    ],
+    "sha256": "16672e553a7469e30aa85e6059c94d45e8ee37db1825edd78f3eabe3aad1f0a2"
+  },
+  "one23.py": {
+    "functions": [
+      "Judge.read"
+    ],
+    "sha256": "cd6d8710d27c21d003192f6b15c80315c4ef3231884fc3e50702ca39ec009157"
+  },
+  "policy29.py": {
+    "functions": [
+      "gate4",
+      "features",
+      "choose"
+    ],
+    "sha256": "78c58aed7abee69c269612980ce02e305ecafa20cfe026d5636ac17127a248e0"
+  },
+  "refit23.py": {
+    "functions": [
+      "run"
+    ],
+    "sha256": "077d7f95b61f35c7b04d9341afb0ef532d3560714f7fd70c86eac2f0b70a85d9"
+  },
+  "robust.py": {
+    "functions": [
+      "clean_view"
+    ],
+    "sha256": "94de642225b3583a0ff5f23daaf16b2917af647cafc6ecf3447a093c44c0703c"
+  },
+  "style.py": {
+    "functions": [
+      "fit_vocab"
+    ],
+    "sha256": "87e84688ff642aca4e13beb3c7467ade1a7f6052b1d5985c43604c580cf50733"
+  },
+  "transfer.py": {
+    "functions": [
+      "design",
+      "fit"
+    ],
+    "sha256": "f35cec83af2bda84832a9e49a988cd5829b5be0997de630ccc686347c3e7d1ea"
+  },
+  "views.py": {
+    "functions": [
+      "weight"
+    ],
+    "sha256": "115d7c4f9d2fbba020a4fad9c4b01bc075696c3579d290d7dabf5fc406fb76f6"
+  },
+  "views_guard.py": {
+    "functions": [
+      "flatten"
+    ],
+    "sha256": "3e7d0adb616fc8f63b8c33f79e629a329121ec238a31cc142f31629f8af5fb7e"
+  }
+}

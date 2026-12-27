@@ -1,0 +1,14 @@
+{
+  "system": "ZiWenGuiTian",
+  "task": 2,
+  "submission": 1185013,
+  "rows": 7031,
+  "sha256": {
+    "prediction.json": "cb11ee6e2e102e9938693569caf2f9607e7a234116c9c5e2ccf4c71a00519b1d",
+    "2_train.json": "260d503c5e1451f6964c25df2071ce88b66c76aa31de96c63c2bb44c3ba61840",
+    "2_test.json": "45d9d3d405680b63881de039e69f568f1f0035aa04a0d2f85699f5fecb4c6d4e",
+    "Task2_StateReview.zip": "43bfc86cde212192cb7d6ed1c2e8b2661458e09c1d8f8499b46a05171492ef62",
+    "development.csv": "bc2f17971450389f0f52abc9fc6a47b8e8f3a85d53fce6bae1715d04b7344b80",
+    "development.mask": "6a2e91c17d60aea93e9d3d1338bd4c85d4294d69a838a085d352b292da294bbb"
+  }
+}

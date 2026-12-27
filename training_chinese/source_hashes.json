@@ -1,0 +1,51 @@
+{
+  "common30.py": {
+    "sha256": "2eda39ecdba03a6751c7c4b7640fa98d17cf2faec3e930567c75cb79f4590461",
+    "symbols": [
+      "logistic"
+    ]
+  },
+  "risk31.py": {
+    "sha256": "f165598a8ba3e01e1c5f75b90e747d7f3b61cf087d8a58ca4b66c88391fd4663",
+    "symbols": [
+      "fit_logit"
+    ]
+  },
+  "predict30.py": {
+    "sha256": "8a6a1bcc4967899bef6c95f84aad2a624abf62df469e70412cc83701554da9f4",
+    "symbols": [
+      "qrows"
+    ]
+  },
+  "learn34.py": {
+    "sha256": "bc656b434aace55765fab0002b7952e31db8184ebd32cf896f52f375fad78845",
+    "symbols": [
+      "vector",
+      "fit"
+    ]
+  },
+  "policy35.py": {
+    "sha256": "7f4c9c63ede97b5b1aa078be141bd022efc3c8d3bf286293989ce9649b5b80bf",
+    "symbols": [
+      "COLS",
+      "train"
+    ]
+  },
+  "policy36.py": {
+    "sha256": "a14fdb82008c7cd0359052bef7741854ac3a06d9f67722a12c61e6d2490af36e",
+    "symbols": [
+      "FEATURES",
+      "vector",
+      "weights",
+      "train"
+    ]
+  },
+  "refit35.py": {
+    "sha256": "34a67290e981865f8a08424ed5824a205c8d31aa808740e526793cfd4cf893b0",
+    "symbols": []
+  },
+  "refit36.py": {
+    "sha256": "4659b03dfb15513629c2ac32d478f7970181588a904351b2e834829e65d3d3e7",
+    "symbols": []
+  }
+}

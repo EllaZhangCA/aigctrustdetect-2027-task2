@@ -1,0 +1,17 @@
+{
+  "model": {
+    "v28_functions": 16,
+    "identical_adapters": 20,
+    "identical_readouts": 4
+  },
+  "mock_protocol_rows": 16,
+  "states": {
+    "training_rows": 205,
+    "arabic_rows": 63,
+    "synthetic_score_pairs": 410,
+    "synthetic_vote_pairs": 820,
+    "synthetic_changes": 101,
+    "mismatches": 0
+  },
+  "scope": "CPU parity with development slots and synthetic margins. No accelerator, corpus scoring or accuracy evaluation."
+}

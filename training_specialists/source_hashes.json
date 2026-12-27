@@ -1,0 +1,69 @@
+{
+  "base33.py": {
+    "functions": [
+      "augment33"
+    ],
+    "sha256": "ab2be755559cf0759bd22259f20a8d9c62d4bd346379245f76cace6065c9c3d8"
+  },
+  "common30.py": {
+    "functions": [
+      "warp",
+      "logistic"
+    ],
+    "sha256": "2eda39ecdba03a6751c7c4b7640fa98d17cf2faec3e930567c75cb79f4590461"
+  },
+  "fit33.py": {
+    "functions": [
+      "encoder",
+      "train_layout",
+      "trainpair"
+    ],
+    "sha256": "417517fa7aa1f6aec1b5b018f8667ed9dfdda5a673d16d585baacd9fdcbc6b36"
+  },
+  "policy30.py": {
+    "functions": [
+      "features"
+    ],
+    "sha256": "b96ac11e5838454841b625c313269da80df7a71a75b364bc30161d8429b3b16f"
+  },
+  "policy32.py": {
+    "functions": [
+      "block"
+    ],
+    "sha256": "534bf6a555b546fba4048dd05e74d01ae3abf063bb8228f09c7f569a8579e6cc"
+  },
+  "policy33.py": {
+    "functions": [
+      "ar_features"
+    ],
+    "sha256": "261053412b39a0f069d7db08bc857b243fd94e9628f743ef7347beedc52d8938"
+  },
+  "predict30.py": {
+    "functions": [
+      "train",
+      "qrows"
+    ],
+    "sha256": "8a6a1bcc4967899bef6c95f84aad2a624abf62df469e70412cc83701554da9f4"
+  },
+  "predict33.py": {
+    "functions": [
+      "balanced",
+      "build_meta"
+    ],
+    "sha256": "62f091a8a700fa054b930a98589e0d597f0cf51b2b4a5ab4f857781a11a386c4"
+  },
+  "refit34.py": {
+    "functions": [
+      "prepare",
+      "fit_pair",
+      "run"
+    ],
+    "sha256": "f6c79f58faddfaeffe7a2f546d70c672f8edc3071c1f3dbf36e1420dafc9d60f"
+  },
+  "risk31.py": {
+    "functions": [
+      "fit_logit"
+    ],
+    "sha256": "f165598a8ba3e01e1c5f75b90e747d7f3b61cf087d8a58ca4b66c88391fd4663"
+  }
+}

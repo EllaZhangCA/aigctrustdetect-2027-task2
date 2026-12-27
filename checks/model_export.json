@@ -1,0 +1,75 @@
+{
+  "booster_identity": 90,
+  "changed": 11,
+  "dictionaries": 19,
+  "entries": 2522,
+  "files": [
+    {
+      "entries": 146,
+      "name": "committee1_0.joblib",
+      "trees": 2,
+      "vocabs": 1
+    },
+    {
+      "entries": 145,
+      "name": "committee1_1.joblib",
+      "trees": 2,
+      "vocabs": 1
+    },
+    {
+      "entries": 146,
+      "name": "committee1_2.joblib",
+      "trees": 2,
+      "vocabs": 1
+    },
+    {
+      "entries": 147,
+      "name": "committee1_3.joblib",
+      "trees": 2,
+      "vocabs": 1
+    },
+    {
+      "entries": 144,
+      "name": "committee1_4.joblib",
+      "trees": 2,
+      "vocabs": 1
+    },
+    {
+      "entries": 244,
+      "name": "committee2_0.joblib",
+      "trees": 4,
+      "vocabs": 2
+    },
+    {
+      "entries": 244,
+      "name": "committee2_1.joblib",
+      "trees": 4,
+      "vocabs": 2
+    },
+    {
+      "entries": 244,
+      "name": "committee2_2.joblib",
+      "trees": 4,
+      "vocabs": 2
+    },
+    {
+      "entries": 244,
+      "name": "committee2_3.joblib",
+      "trees": 4,
+      "vocabs": 2
+    },
+    {
+      "entries": 244,
+      "name": "committee2_4.joblib",
+      "trees": 4,
+      "vocabs": 2
+    },
+    {
+      "entries": 574,
+      "name": "full23.joblib",
+      "trees": 60,
+      "vocabs": 4
+    }
+  ],
+  "unique_keys": 585
+}

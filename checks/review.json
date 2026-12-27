@@ -1,0 +1,21 @@
+{
+  "active_neural_cases": 16,
+  "prosody_cases": 40,
+  "prosody_accept": 14,
+  "proposal_cases_1": 500,
+  "proposal_accept_1": 98,
+  "arabic_confirmed": 258,
+  "proposal_cases_2": 500,
+  "proposal_accept_2": 91,
+  "chinese_frozen": 40,
+  "chinese_v34": 15,
+  "chinese_v35": 19,
+  "chinese_v36": 53,
+  "route0": 72,
+  "changed_vs_state": 25,
+  "route3": 72,
+  "feature_comparisons": 20,
+  "route1": 72,
+  "route2": 72,
+  "errors": 0
+}
